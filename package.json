@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@dataconnect/generated": "file:src/dataconnect-generated",
+    "bootstrap": "^5.3.6",
+    "firebase": "^12.3.0"
+  },
+  "name": "laclave-fitnessclub",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Dev. Natalia V. Herrera",
+  "license": "ISC",
+  "description": ""
+}
